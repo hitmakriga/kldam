@@ -1,0 +1,5 @@
+requests>=2.32,<3
+beautifulsoup4>=4.12,<5
+playwright>=1.49,<2
+gspread>=6,<7
+tzdata
